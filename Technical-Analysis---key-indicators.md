@@ -1,6 +1,7 @@
 
 ***
 # Support and Resistance
+To generate the support and resistance lines, we chose the top 3 local minima and maxima of the BTC price graph and found the line of best fit through those points. 
 
 # Moving Averages
 
