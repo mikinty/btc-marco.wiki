@@ -14,6 +14,7 @@ An exponential moving average is similar to the simple moving average, except th
 
 # Moving Average Convergence Divergence (MACD)
 The MACD is another indicator that incorporates two moving averages of a price. The MACD is usually calculated using the following equation:
+
 12-period EMA - 26-period EMA
 
 # Bollinger Bands
