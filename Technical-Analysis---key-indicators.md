@@ -40,7 +40,7 @@ TP (typical price)=(High+Low+Close)÷3
 
 *m*=Number of standard deviations (typically 2)
 
-σ[TP,*n*]=Standard Deviation over last n periods of TP
+*σ*[TP,*n*]=Standard Deviation over last n periods of TP
 
 It is thought that when prices move closer to the upper band, the the market is more overbought, and when prices move to closer to the lower band, the the market is more oversold. Since standard deviation from the MA is a measure of volatility in this case, constricting bands are a sign of reduced volatility while expanding bands are a sign of increased volatility. 
 
