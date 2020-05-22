@@ -23,14 +23,23 @@ Bollinger Bands consist of an upper and a lower band that are used to generate o
 According to Investopedia, this is a typical Bollinger Band calculation method:
 
 BOLU=MA(TP,n)+m∗σ[TP,n]
+
 BOLD=MA(TP,n)−m∗σ[TP,n]
-where:
+
+**where:**
+
 BOLU=Upper Bollinger Band
+
 BOLD=Lower Bollinger Band
+
 MA=Moving average
+
 TP (typical price)=(High+Low+Close)÷3
+
 n=Number of days in smoothing period (typically 20)
+
 m=Number of standard deviations (typically 2)
+
 σ[TP,n]=Standard Deviation over last n periods of TP
 
 It is thought that when prices move closer to the upper band, the the market is more overbought, and when prices move to closer to the lower band, the the market is more oversold. Since standard deviation from the MA is a measure of volatility in this case, constricting bands are a sign of reduced volatility while expanding bands are a sign of increased volatility. 
