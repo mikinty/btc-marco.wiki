@@ -18,7 +18,7 @@ The MACD is another indicator that incorporates two moving averages of a price. 
 12-period EMA - 26-period EMA
 
 # Bollinger Bands
-Bollinger Bands consist of an upper and a lower band that are used to generate overbought or oversold signals based on a 20-day simple moving average (EMA). The two bands (upper and lower) are calculated by finding the value which is 2 standard deviations above and below the MA line. 
+Bollinger Bands consist of an upper and a lower band that are used to generate overbought or oversold signals based on a 20-day simple moving average (SMA). The two bands (upper and lower) are calculated by finding the value which is 2 standard deviations above and below the MA line. 
 
 According to Investopedia, this is a typical Bollinger Band calculation method:
 
